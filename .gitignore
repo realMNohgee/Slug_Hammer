@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.DS_Store
+*.swp
+*.swo
+*~
+.slug_hammer_stopwords.json
