@@ -1,4 +1,5 @@
 # 🔨 Slug_Hammer
+![CI](https://github.com/realMNohgee/Slug_Hammer/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Slug_Hammer** — URL slug generator. Transliteration, stop word removal, uniqueness, batch mode. **Zero dependencies.**
 
