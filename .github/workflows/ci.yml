@@ -9,6 +9,6 @@ jobs:
         with:
           python-version: '3.9'
       - name: Compile check
-        run: python3 -m py_compile Slug_Hammer.py
+        run: python3 -m py_compile slug_hammer.py
       - name: Smoke test (--help)
-        run: python3 Slug_Hammer.py --help
+        run: python3 slug_hammer.py --help
